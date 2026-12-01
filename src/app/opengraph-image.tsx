@@ -187,8 +187,7 @@ export default async function OpenGraphImage() {
             }}
           >
             <span>
-              Starting at ${offer.pricePerFoot}/ft if you order before
-              Thanksgiving (reg. ${offer.regularPricePerFoot})
+              Starting at ${offer.pricePerFoot}/ft
             </span>
             <span>Free on-site measure</span>
             <span>{site.phoneDisplay}</span>

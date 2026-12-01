@@ -6,7 +6,6 @@ import {
   bonusTotal,
   bonuses,
   coreIncludes,
-  deal,
   formatUsd,
   offer,
 } from "@/lib/offer";
@@ -56,13 +55,9 @@ export function ValueStack() {
                   ))}
                 </ul>
                 <div className="mt-6 rounded-xl border border-primary/30 bg-primary/10 px-4 py-3 text-sm">
-                  Regular rate{" "}
-                  <span className="line-through text-muted-foreground">
-                    ${offer.regularPricePerFoot}/ft
-                  </span>
-                  {" — "}
+                  Starting at{" "}
                   <span className="font-semibold text-primary">
-                    starting at ${offer.pricePerFoot}/ft {deal.deadlinePhrase}
+                    ${offer.pricePerFoot}/ft
                   </span>{" "}
                   all-inclusive.
                 </div>

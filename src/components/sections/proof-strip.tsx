@@ -1,12 +1,11 @@
-import { deal, offer } from "@/lib/offer";
+import { offer } from "@/lib/offer";
 import { site } from "@/lib/site";
 
 const items = [
   "Family-owned Mansfield / DFW",
   "Best all-in deal in DFW",
   "Roofing + soffit specialists",
-  `Starting at $${offer.pricePerFoot}/ft ${deal.deadlinePhrase}`,
-  `Reg. $${offer.regularPricePerFoot}/ft`,
+  `Starting at $${offer.pricePerFoot}/ft`,
   "Lifetime workmanship",
   `${site.monthlyCapacity} installs / month`,
   "Controller included",

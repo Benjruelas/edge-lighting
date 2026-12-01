@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { deal, offer } from "@/lib/offer";
+import { offer } from "@/lib/offer";
 import { site } from "@/lib/site";
 
 export function Hero() {
@@ -41,12 +41,11 @@ export function Hero() {
           </h1>
           <p className="hero-enter hero-enter-delay-3 mt-4 max-w-lg text-[15px] leading-relaxed text-muted-foreground sm:mt-6 sm:text-lg">
             Aluminum-track LED soffit lighting for Mansfield &amp; {site.region}
-            — installed in one day by a roofing crew. Normally $
-            {offer.regularPricePerFoot}/ft —{" "}
+            — installed in one day by a roofing crew.{" "}
             <span className="text-foreground">
-              starting at ${offer.pricePerFoot}/ft {deal.deadlinePhrase}
+              Starting at ${offer.pricePerFoot}/ft
             </span>
-            .
+            , controller included.
           </p>
           <div className="hero-enter hero-enter-delay-4 mt-7 flex w-full flex-col gap-2.5 sm:mt-9 sm:flex-row sm:items-center sm:gap-3">
             <Button
@@ -70,13 +69,11 @@ export function Hero() {
           </div>
           <p className="hero-enter hero-enter-delay-4 mt-4 text-xs leading-relaxed text-muted-foreground/90 sm:mt-5 sm:text-sm">
             <span className="sm:hidden">
-              Starting at ${offer.pricePerFoot}/ft {deal.deadlinePhrase} (reg. $
-              {offer.regularPricePerFoot}) · Free measure
+              Starting at ${offer.pricePerFoot}/ft · Free measure
             </span>
             <span className="hidden sm:inline">
-              {offer.name} · Starting at ${offer.pricePerFoot}/ft{" "}
-              {deal.deadlinePhrase} (reg. ${offer.regularPricePerFoot}/ft) ·
-              Free on-site measure
+              {offer.name} · Starting at ${offer.pricePerFoot}/ft all-in · Free
+              on-site measure
             </span>
           </p>
         </div>
