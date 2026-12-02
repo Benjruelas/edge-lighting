@@ -99,9 +99,9 @@ export const packages = [
 export const guarantees = [
   {
     title: "Free On-Site Measure",
-    type: "Unconditional",
+    type: "Quote visit",
     description:
-      "We measure your eaves, recommend the right package, and quote the job. Don’t love it? You pay nothing.",
+      "We measure your eaves, recommend the right package, and give you a written quote.",
   },
   {
     title: "Lifetime Workmanship",
@@ -128,7 +128,7 @@ export const processSteps = [
     step: 1,
     title: "Request your free measure",
     description:
-      "Call or submit the form. We schedule a no-obligation on-site measure at your home.",
+      "Call or submit the form. We schedule an on-site measure at your home.",
   },
   {
     step: 2,

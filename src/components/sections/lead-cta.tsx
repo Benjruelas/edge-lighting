@@ -28,8 +28,8 @@ export function LeadCta() {
         <Reveal>
           <SectionHeading
             eyebrow="FREE ON-SITE MEASURE"
-            title="Get a quote. Keep the risk on us."
-            description={`Tell us about your home. We’ll call to schedule a free on-site measure — footage, package recommendation, and a clear quote starting at $${offer.pricePerFoot}/ft. Don’t love it? You pay nothing.`}
+            title="Get a clear quote for your home."
+            description={`Tell us about your home. We’ll call to schedule a free on-site measure — footage, package recommendation, and a clear quote starting at $${offer.pricePerFoot}/ft.`}
           />
           <ul className="mt-8 space-y-3 text-sm text-muted-foreground">
             {[

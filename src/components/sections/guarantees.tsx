@@ -29,9 +29,9 @@ export function Guarantees() {
       <div className="relative mx-auto max-w-6xl">
         <Reveal>
           <SectionHeading
-            eyebrow="RISK REVERSAL"
-            title="Four guarantees. You keep the upside. We keep the risk."
-            description="Custom installed lighting shouldn’t be “no questions asked refund.” It should be service guarantees that make saying yes feel safe."
+            eyebrow="COVERAGE"
+            title="What we stand behind after the install."
+            description="A free on-site measure, then workmanship, parts, and weather coverage for the system we install."
           />
         </Reveal>
 
