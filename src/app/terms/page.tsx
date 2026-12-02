@@ -105,9 +105,9 @@ export default function TermsPage() {
               5. On-site measure
             </h2>
             <p>
-              The on-site measure and quote are complimentary and carry no
-              obligation to purchase. If you decline the proposal, you owe nothing
-              for the visit.
+              The on-site visit covers linear footage, fascia color match,
+              controller placement, and a written quote. Website estimates are not
+              binding. Installation starts only after a signed proposal.
             </p>
           </section>
 
